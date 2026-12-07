@@ -5,21 +5,20 @@
     "name": "STAR-BUFF",
     "organization": "star_buff",
     "category": "merchant",
-    "subcategory": "",
+    "subcategory": "offchain_marketplace",
     "website": "https://t.me/starbuff",
-    "description": "STAR-BUFF is a digital goods marketplace operating in the Telegram and TON ecosystem. The project sells Telegram Stars, Telegram Premium subscriptions and Telegram Gifts."
+    "description": "STAR-BUFF is a digital goods marketplace operating in the Telegram and TON ecosystem, offering Telegram Stars, Telegram Premium subscriptions and Telegram Gifts. Telegram Gifts are bought and sold through marketplace services and may be delivered directly to buyers through Telegram."
   },
   "addresses": [
     {
       "address": "EQDKNXRslS-kayyBNBW_RzW_jQCqVzENMALqSAJ9tCNl_RuE",
       "source": "https://t.me/starbuff",
-      "comment": "Main payment address used by STAR-BUFF for commercial transactions",
+      "comment": "Main TON payment wallet used by STAR-BUFF for commercial transactions, including Telegram Gifts marketplace operations",
       "tags": [
         "telegram-stars",
-        "telegram-premium"
-      ],
-      "submittedBy": "Star-Buff",
-      "submissionTimestamp": "2026-12-06T18:21:00Z"
+        "telegram-premium",
+        "telegram-gifts"
+      ]
     }
   ]
 }
