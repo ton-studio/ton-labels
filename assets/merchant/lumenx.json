@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "label": "lumenx",
+        "name": "LumenX",
+        "category": "merchant",
+        "subcategory": "offchain_marketplace",
+        "website": "https://lumenx.store",
+        "description": "Telegram NFT & Stars Shop (https://t.me/LumenXApp)",
+        "organization": "lumenx"
+    },
+    "addresses": [
+        {
+            "address": "EQCKYlDZjM1bZb94CwHk_01bdgQigr3U7yXvASsxX2QOLJ6S",
+            "source": "https://tonviewer.com/EQCKYlDZjM1bZb94CwHk_01bdgQigr3U7yXvASsxX2QOLJ6S Shop wallet: receives customer payments and buys Telegram Stars from Fragment (EQCFJEP4WZ_mpdo0_kMEmsTgvrMHG7K_tWY16pQhKHwoOoy2). Submitted by the LumenX team.",
+            "comment": "LumenX shop wallet",
+            "tags": [
+                "telegram-stars",
+                "telegram-gifts"
+            ],
+            "submittedBy": "amcntsh",
+            "submissionTimestamp": "2026-12-16T00:00:00Z"
+        }
+    ]
+}
