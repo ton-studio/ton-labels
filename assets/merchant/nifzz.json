@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "label": "nifzz",
+    "name": "Nifzz",
+    "category": "merchant",
+    "subcategory": "",
+    "website": "https://t.me/nifzz",
+    "description": "TON-based trading of Telegram usernames via Fragment and Telegram gift NFTs, with payments and transfers settled in TON.",
+    "organization": "nifzz"
+  },
+  "addresses": [
+    {
+      "address": "EQD-3sywPb2N_NSY5B24I9uxKN8gR_C0qgHoM49sYSAt219G",
+      "source": "https://t.me/testinifz/230",
+      "comment": "Main TON wallet used by Nifzz for business payments, Fragment username transfers, and Telegram gift NFT transfers",
+      "tags": [],
+      "submittedBy": "nifzxd",
+      "submissionTimestamp": "2026-12-27T00:00:00Z"
+    }
+  ]
+}
