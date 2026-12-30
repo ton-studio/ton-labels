@@ -1,0 +1,20 @@
+{
+    "metadata": {
+        "label": "defiway",
+        "category": "bridge",
+        "subcategory": "",
+        "website": "https://defiway.com/bridge",
+        "description": "",
+        "organization": "defiway"
+    },
+    "addresses": [
+        {
+            "address": "EQCpmKInwHDdU20NCsBbitbHsoP1O7zJ3zF5HTc5fQwCsyzL",
+            "source": "",
+            "comment": "Bridge Address",
+            "tags": [],
+            "submittedBy": "DefiwayDev",
+            "submissionTimestamp": "2026-12-30T00:00:00Z"
+        }
+    ]
+}
